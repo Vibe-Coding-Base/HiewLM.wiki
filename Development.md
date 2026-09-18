@@ -1,7 +1,7 @@
 # Developer guide
 
 How hiewLM is put together, how to extend it, and why it is shaped the way it is.
-For what the tool does from a user's seat, see [USAGE.md](Usage).
+For what the tool does from a user's seat, see [Usage](Usage).
 
 - [Getting started](#getting-started)
 - [Architecture](#architecture)
